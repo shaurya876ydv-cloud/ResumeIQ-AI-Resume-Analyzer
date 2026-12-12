@@ -1,0 +1,33 @@
+ARJUN MEHRA
+Dehradun, India | arjun.mehra@example.com | +91 98765 43210
+GitHub: github.com/arjunmehra | LinkedIn: linkedin.com/in/arjunmehra
+
+CAREER OBJECTIVE
+Computer Science student interested in Python development and practical software projects. Enjoys learning new technologies and building useful applications.
+
+EDUCATION
+B.Tech in Computer Science and Engineering
+Example Institute of Technology | 2024 – Present
+Relevant coursework: Programming Fundamentals, Data Structures, Database Management Systems
+
+TECHNICAL SKILLS
+Python, C++, HTML, CSS, JavaScript, SQL, Git, GitHub, Problem Solving, Communication
+
+PROJECTS
+Student Record Manager | Python, SQLite
+- Developed a simple desktop application to add, search, update, and manage student records.
+- Implemented input validation and organised data storage using SQLite.
+
+Personal Portfolio Website | HTML, CSS, JavaScript
+- Designed and built a responsive portfolio website to showcase projects and technical skills.
+- Improved page navigation and layout for desktop and mobile screens.
+
+EXPERIENCE
+Student Project Team Member | College Technology Club
+- Collaborated with a four-member team to plan and build a small event registration prototype.
+- Created the registration form interface and tested common input errors.
+
+CERTIFICATIONS & ACTIVITIES
+- Introduction to Python Programming — Example Learning Platform
+- Participated in a college-level coding event.
+- Interests: cricket, badminton, technology, and reading.

@@ -1,0 +1,3 @@
+Junior Python Developer — Sample Job Description
+
+We are looking for an entry-level Python developer who enjoys solving problems and learning through projects. The candidate should understand Python fundamentals, SQL databases, Git version control, and REST APIs. Familiarity with Flask or Django is helpful. Good communication, debugging, and teamwork skills are valued.
